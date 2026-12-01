@@ -75,8 +75,8 @@
 ### 📊 GitHub cards
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aryanchoudhary7871-create&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanchoudhary7871-create&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryanchoudhary7871-create&theme=github_dark" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aryanchoudhary7871-create&theme=github_dark" alt="Most used languages" />
 </div>
 
 ### 🐍 Contribution animation
